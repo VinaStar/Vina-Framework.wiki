@@ -1,1 +1,2 @@
-# Getting Started
+# Creating a new Resource
+Coming soon
